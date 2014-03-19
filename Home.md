@@ -14,7 +14,7 @@ This site is currently under construction. If you are interested in helping, ple
 <ul>
     <li><a href="https://github.com/MoonLightDE/MoonLightDE/wiki/Building-instructions">Building instructions</a></li>
     <li><a href="https://github.com/MoonLightDE/MoonLightDE/wiki/Architecture-details">Architecture details</a></li>
-    <li>Important concepts</li>
+    <li><a href="https://github.com/MoonLightDE/MoonLightDE/wiki/Key-concepts">Important concepts</a></li>
     <li>Recommended bibliography</li>
 </ul>
 
