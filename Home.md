@@ -12,10 +12,10 @@ This site is currently under construction. If you are interested in helping, ple
 
 <h2>Development</h2>
 <ul>
-    <li>Intrucciones de construcción</li>
-    <li>Detalles de la arquitectura</li>
-    <li>Conceptos importantes</li>
-    <li>Bibliografía recomendada</li>
+    <li>Building instructions</li>
+    <li>Architecture details</li>
+    <li>Important concepts</li>
+    <li>Recommended bibliography</li>
 </ul>
 
 <h2>Mission</h2>
