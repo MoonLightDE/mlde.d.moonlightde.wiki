@@ -1,48 +1,44 @@
-El núcleo del entorno de escritorio es el encargado de gestionar los diferentes componentes del mismo y de permitir su comunicación.
+The desktop environment core is responsible for managing the various components of the desktop environment and to allow communication.
 
-# Requisitos funcionales del núcleo
+### Core functional requirements
 
-  1. Gestionar el ciclo de vida del EE
+1. **Manage the DE life cicle**
+> Description: The DE goes through a set of states which determine the behavior of the applications that compose it; therefore notifications should be issued when a change occurs. The states are: starting, running, blocked and ending.
 
-        Descripción: El EE pasa por un conjunto de estados estos determinan el comportamiento de las aplicaciones que lo componen por ello se deben emitir notificaciones cuando ocurra un cambio. Los estados son: iniciando, en ejecución, bloqueado y finalizando.
+  **Flows:**
+   * Starting: Registered components in the specified profile are activated and the main widgets are loaded. If a profile is not specified, use "Default"; in the absence of it, copy the original one from the system is loaded. An interface to indicate that components are being loaded is displayed.
+   * Running: The desktop is shown.
+   * Blocked: The blocking screen is shown.
+   * Ending: If other applications are running the user is prompted for confirmation; after that, the session is closed.
+  
+2. **Managing components**
+> Description: Components provide the functionality to the system. A set of these are loaded at logon and another is loaded on demand. These can be installed in different places so the system should allow to set the path in which they are sought. For more information about components see the [CppMicroServices](http://cppmicroservices.org/doc_latest/index.html) documentation.
 
-    Flujos:
-        Inicio: Se activan los componentes registrados en el perfil especificado y se cargan los "widgets" principales.Si no se específica un perfil utilizar "Default", en caso de no existir copiar el original del sistema. Se muestra una interfaz que indique que se están cargando los componentes.
-        Ejecución: Se muestra el escritorio.
-        Bloqueo: Se muestra la pantalla de bloqueo.
-        Finalizado: Si existen otras aplicaciones en ejecución se le pide una confirmación al usuario luego se cierra la sesión.
+  **Flows:**
+   * Load: Given the name of a component, locate the appropriate library, load it and enable the module.
+   * Unload: If the component services are not being used, disable and unload the module.
+   * List: Generate a list of the installed components on your system.
 
-    Gestionar componentes
+3. **Managing services**
+> Description: Communication between components takes place via a service layer. These are exported interfaces to the service registry and can be accessed from other components. These interfaces have an associated set of properties that identify them and that are used for further localization. When a component wishes to use a service exported by another one, must perform a contract, to record the dependence. The contracts are used to prevent them from being downloaded components whose code is being used. For more information on services see the [CppMicroServices] (http://cppmicroservices.org/doc_latest/index.html) documentation.
 
-        Descripción: Los componentes aportan las funcionalidades al sistema. Un conjunto de estos son cargados al inicio de sesión y otro es cargado bajo demanda. Estos pueden estar instalados en diferentes lugares por lo que el sistema debe permitir configurar la dirección en la que son buscados. Para más información sobre los componentes consulte la documentación de CppMicroServices.
+  **Flows:**
+   *  Register: Allow to export an interface's instance and its properties as a service.
+   *  Search: Allow the recovery of exported services using filters on properties. To filter, treatment of regular expressions must be used.
+   * Perform contract: Allow from registration of an exported service, a contract is made.
+   * Get instance: From the service contract, it should be allowed to obtain the associated object.
+   * Release contract: Allow a contract to be closed.
 
-    Flujos:
-        Cargar: Dado el nombre de un componente, localizar la biblioteca correspondiente, cargarla y activar el módulo.
-        Descargar: Si los servicios del componente no están siendo utilizados desactivar y descargar el módulo.
-        Listar: Generar una lista con los componentes instalados en el sistema.
+4. **Manage configuration profile**
+> Description: The DE is formed from the components installed in the system, among them are the functionalities. Configuration profile is the name given to a selection of these components. Profiles are used to define which components are loaded at logon. They can also be used to separate the desktop components across multiple instances, for development purposes or to isolate unstable components.
 
-    Gestionar Servicios
+  **Flows:**
+   * Get modules list: The system will allow to obtain a list of configured modules.
+   * Add module: The system will allow to add a module to the profile's list.
+   * Remove module: The system will allow to remove a module to the profile's list.
 
-        Descripción: La comunicación entre componentes tiene lugar por medio de una capa de servicios. Estos son interfaces exportadas al registro de servicio y que pueden ser accedidas desde otros componentes. Dichas interfaces tienen asociado un conjunto de propiedades que las identifican y que son utilizadas para su posterior localización. Cuando un componente desee utilizar un servicio exportado por otro debe realizar un contrato, para registrar la dependencia. Los contratos son utilizados para evitar que sean descargados componentes cuyo código está siendo utilizado. Para más información sobre los servicios consulte la documentación de CppMicroServices.
 
-    Flujos:
-        Registrar: Permitir exportar una instancia de una interfaz y sus propiedades como servicio.
-        Buscar: Permitir la recuperación de los servicios exportados utilizando filtros sobre las propiedades. Para el filtrado se debe utilizar tratamiento de expresiones regulares.
-        Realizar contrato: Permitir que a partir del registro de un servicio exportado se realice un contrato.
-        Obtener instancia: A partir del contrato de servicio se debe permitir obtener el objeto asociado.
-        Liberar contrato: Permitir que un contrato sea cerrado.
-
-    Gestionar perfil de configuración
-
-        Descripción: El EE se conforma a partir de los componentes instalados en el sistema, en ellos se encuentran las funcionalidades. Se llama perfil de configuración a una selección de estos componentes. Los perfiles se utilizan para definir que componentes son cargados al inicio de sesión. Además puede ser utilizados para separar los componentes del escritorio en varias instancias, con fines de desarrollo o para aislar componentes inestables.
-
-    Flujos:
-        Obtener lista de módulos: El sistema de permitir obtener la lista de los módulos configurados.
-        Agregar módulo: El sistema debe permitir agregar un módulo a la lista del perfil.
-        Quitar módulo: El sistema debe permitir quitar un módulo de la lista del perfil.
-
-Requisitos no funcionales del núcleo:
-
-Consumir menos de 3 Mb de memoria RAM.
-Cargar en menos de 500ms.
-Cumplir con el estándar de especificación de actividades para el escritorio de XDG.
+### Core non-functional requirements:
+  * To consume less than 3 Mb of RAM.
+  * To be loaded in less than 500ms.
+  * To fulfill the standard specification of activities for the XDG desktop.
