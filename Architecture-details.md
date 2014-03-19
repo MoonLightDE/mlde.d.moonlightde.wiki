@@ -5,7 +5,7 @@ In the configuration profile the EE core is prompted with which components it sh
 With the goal of reducing inter-component dependencies, communication between them is established through a service layer. Thus greater flexibility in the system is achieved and the communication between them is provided. For more information on the service layer, consult the library documentation <a href="http://cppmicroservices.org/doc_latest/index.html">CppMicroServices</a>, this can be generated from source.
 
 ### Components:
-* Core
+* <a href="https://github.com/MoonLightDE/MoonLightDE/wiki/Core-description">Core</a>
 * Panel
 * Files manager
 * Windows manager
