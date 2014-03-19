@@ -1,20 +1,19 @@
-Recomendamos a los recienllegados y al resto de los integrantes del proyecto consultar la siguiete bibliografía:
+We recommend to new arrivals and the rest of the project team, to consult the following bibliography:
 
-1. C++ y Qt
-  * [Introduction to design patterns in C++ with Qt] (http://sunshine.prod.uci.cu/search/Ezust%20y%20Ezust%20-%202007%20-%20An%20introduction%20to%20design%20patterns%20in%20C++%20with%20Qt
-) Este libro te dara todas las bases, para poder trabajar con Qt y C++ es genial para los principiantes.
-  * [Aprenda Qt hoy mismo] (http://sunshine.prod.uci.cu/book/4e8f5357057174278c000043/) Para aquellos que tiene poco tiempo  este libro te dará la bases para el trabajo con Qt.
-  * Documentación de QtCreator.
+1. C++ and Qt
+  * Introduction to design patterns in C++ with Qt. This book will give you all the basis to be able to work with Qt and C++, is great for beginners.
+  * Aprenda Qt hoy mismo (Learn Qt today). For those who have little time, this book will give you the basis for working with Qt.
+  * QtCreator documentation.
 
 1. Git
-  * [Git Magic] (http://sunshine.prod.uci.cu/book/4e77a6400571742a9a000004/), un buen libro que cubre las necesidades basicas de git.
-  * Documentación oficial, disponible en los repositorios como git-doc.
+  * Git Magic. A good book that covers git basic needs.
+  * Official documentation, available in repositories as git-doc.
 
 1. CMake
-  * Documentación oficial, disponible en los repositorios como cmake-doc.
-  * Documentación de QtCreator.
+  * Official documentation, available in repositories as cmake-doc.
+  * QtCreator documentation.
 
-Es válido destacar que el Qt 5 trae dentro de el una bibliografia genial, te dara todas las respuestas que puedas necesitar, ademas de ejemplos muy intuitivos.
+Is valid to underline that Qt 5 has inside a great bibliography, it will give you all the answers you may need, besides very intuitive examples.
 
-
-si conoces de algun otro puedes hacernoslo llegar...envialo a afcharon@estudiantes.uci.cu o eeperez@estudiantes.uci.cu (PREFERENTEMENTE EN ESPAÑOL)
+If you know any other, please contact us to send it via e-mail so we will be able to put the links in here...
+Send it to afcharon@estudiantes.uci.cu or eeperez@estudiantes.uci.cu
