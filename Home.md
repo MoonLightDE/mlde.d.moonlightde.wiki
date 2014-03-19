@@ -3,11 +3,11 @@ Welcome to the MoonLightDE wiki!
 This site is currently under construction. If you are interested in helping, please contact us.
 
 <ul>
-    <li>https://groups.google.com/d/forum/moonlightde</li>
-    <li>http://twitter.com/moonlightDE</li>
-    <li>http://facebook.com/moonlightDE</li>
-    <li>https://plus.google.com/106073381586416542932/</li>
-    <li>http://freenode.net/ ##moonlightDE</li>
+    <li><a href="https://groups.google.com/d/forum/moonlightde">https://groups.google.com/d/forum/moonlightde</a></li>
+    <li><a href="http://twitter.com/moonlightDE">http://twitter.com/moonlightDE</a></li>
+    <li><a href="http://facebook.com/moonlightDE">http://facebook.com/moonlightDE</a></li>
+    <li><a href="https://plus.google.com/106073381586416542932/">https://plus.google.com/106073381586416542932/</a></li>
+    <li><a href="http://freenode.net/ ##moonlightDE">http://freenode.net/ ##moonlightDE</a></li>
 </ul>
 
 <h2>Development</h2>
