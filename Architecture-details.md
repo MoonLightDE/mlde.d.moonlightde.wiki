@@ -2,7 +2,7 @@ Moonlight Desktop Environment (DE) is aimed at low-performance devices, for this
 
 In the configuration profile the EE core is prompted with which components it should load, once they're loaded the desktop compositor takes over and looks for profile configured widgets and mounts them on the desktop. Then control passes to Qt event stream.
 
-With the goal of reducing inter-component dependencies, communication between them is established through a service layer. Thus greater flexibility in the system is achieved and the communication between them is provided. For more information on the service layer, consult the library documentation <a href="http://cppmicroservices.org/doc_latest/index.html">CppMicroServices<a>, this can be generated from source.
+With the goal of reducing inter-component dependencies, communication between them is established through a service layer. Thus greater flexibility in the system is achieved and the communication between them is provided. For more information on the service layer, consult the library documentation <a href="http://cppmicroservices.org/doc_latest/index.html">CppMicroServices</a>, this can be generated from source.
 
 ### Components:
 * Core
