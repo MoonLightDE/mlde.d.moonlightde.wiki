@@ -1,6 +1,6 @@
 In this tutorial we will explain the necessary steps to build Moonlight desktop environment. If yoy find any mistake please report it to the mailing list.
 
-### Dependencias
+### Dependencies
 1. GCC 4.6 (available in repositories)
 2. CMake 2.8 (available in repositories: debian wheezy, ubuntu 13.04, 13.10)
 3. QT 5.2 and its dependencies
