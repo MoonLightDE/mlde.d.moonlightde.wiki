@@ -28,18 +28,14 @@ export LD_LIBRARY_PATH="$QTDIR/lib"
 Now we are ready to build the system, is important to perform the steps just as shown in here:
 
 1. **LibCppMicroServices**
-  1. Download the sources: `git clone https://codecomunidades.uci.cu/moonlight/cppmicroservices.git`
-     + In case git command fails, use the following address: `git clone https://10.128.60.232/moonlight/cppmicroservices.git`
-     + Visit [this page] (https://codecomunidades.uci.cu/moonlight/moonlightde/wikis/Problemas_con_Git) in case of the occurrence of other mistakes.
+  1. Download the sources: `git clone https://github.com/MoonLightDE/CppMicroServices.git`
   2. Create a folder to compile: `mkdir build` and access to the folder `cd build`
   3. Configure the building of LibC++MicroServices: `cmake .. -DLIBRARY_INSTALL_DIR=/usr/local/lib`. If you wish this library documentation to be generated before executing this step, you must install the package doxygen, the generated documentation is installed in: `/usr/local/share/CppMicroServices/doc/`.
   4. Build: `make`
   5. Install: `sudo checkinstall --pkgname libc++microservices`
 
 2. **Core**
-   1. Download the sources: `git clone -b core https://codecomunidades.uci.cu/moonlight/moonlightde.git`
-      + In case the git command fails, use the following address `git clone https://10.128.60.232/moonlight/moonlightde.git`
-      + Visit [this page] (https://codecomunidades.uci.cu/moonlight/moonlightde/wikis/Problemas_con_Git) in case of the occurrence of other mistakes.
+   1. Download the sources: `git clone -b core https://github.com/MoonLightDE/MoonLightDE.git`
    2. Create a "build" folder inside the folder containing the sources: `mkdir build`.
    3. Configure cmake: `cmake ...`
    4. Build: `make`
