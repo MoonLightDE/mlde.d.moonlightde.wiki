@@ -1,4 +1,4 @@
-In this tutorial we will explain the necessary steps to build Moonlight desktop environment. If yoy find any mistake please report it to the mailing list.
+In this tutorial we will explain the necessary steps to build Moonlight desktop environment. If you find any mistake please report it to the mailing list.
 
 ### Dependencies
 1. GCC 4.6 (available in repositories)
