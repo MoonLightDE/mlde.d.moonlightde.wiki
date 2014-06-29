@@ -24,7 +24,8 @@ export PKG_CONFIG_PATH="$QTDIR/lib/pkgconfig"
 replace library path by the real path where is installed
 export LD_LIBRARY_PATH="$QTDIR/lib"
 ```
-
+4. [liblxqt](https://github.com/lxde/liblxqt) for Qt5
+5. [libqtxdg](https://github.com/lxde/libqtxdg) for Qt5
 Now we are ready to build the system, is important to perform the steps just as shown in here:
 
 1. **LibCppMicroServices**
