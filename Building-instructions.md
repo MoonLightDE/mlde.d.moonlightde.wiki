@@ -3,6 +3,8 @@ In this tutorial we will explain the necessary steps to build Moonlight desktop 
 ### Dependencies
 1. GCC 4.6 (available in repositories)
 2. CMake 2.8 (available in repositories: debian wheezy, ubuntu 13.04, 13.10)
+4. [liblxqt](https://github.com/lxde/liblxqt) for Qt5
+5. [libqtxdg](https://github.com/lxde/libqtxdg) for Qt5
 3. QT 5.2 and its dependencies
 
 > libx11-xcb-dev libxcb-dri2-0-dev libxcb-glx0-dev libxcb-icccm4 libxcb-image0 libxcb-render-util0 libxcb-sync0 libxxf86vm-dev<br>
@@ -24,8 +26,6 @@ export PKG_CONFIG_PATH="$QTDIR/lib/pkgconfig"
 replace library path by the real path where is installed
 export LD_LIBRARY_PATH="$QTDIR/lib"
 ```
-4. [liblxqt](https://github.com/lxde/liblxqt) for Qt5
-5. [libqtxdg](https://github.com/lxde/libqtxdg) for Qt5
 Now we are ready to build the system, is important to perform the steps just as shown in here:
 
 1. **LibCppMicroServices**
