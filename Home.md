@@ -35,7 +35,7 @@ Experiment: Reusing components created by others you will be able to implement y
 
 Share: Modular focus followed by Moonlight desktop environment allows reusing its components in other systems, contributing to a common base creation for desktop applications in GNU/Linux.
 
-<h2>Colaboration areas</h2>
+<h2>Collaboration areas</h2>
 <ul>
     <li>Design</li>
     <li>Development</li>
