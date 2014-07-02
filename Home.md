@@ -25,7 +25,7 @@ To create a desktop environment which is compatible with low performance devices
 
 Integration in Moonlight desktop environment is reached, internally, through grouping different modules into a single application as plugins and, externally, using XDG standards to allow interoperability with applications developed by third.
 
-<h2>Oportunities</h2>
+<h2>Opportunities</h2>
 
 Create: A desktop environment compatible with low performance devices such as Raspberry-pi, obsolete computers, embeded devices and another devices where it will be impossible to use a modern desktop environment due to its higher memory usage.
 
