@@ -41,5 +41,7 @@ Now we are ready to build the system, is important to perform the steps just as 
    3. Configure cmake: `cmake ...`
    4. Build: `make`
    5. Install: `sudo checkinstall --pkgname moonlight-core`
+3. Lxqt-session (ver ayuda de lxqt)
+4. Lxqt-common (ver ayuda de lxqt)
 
 To execute moonlight write the command: `moonlightDEcore`.
