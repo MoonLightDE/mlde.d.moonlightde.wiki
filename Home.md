@@ -21,7 +21,7 @@ This site is currently under construction. If you are interested in helping, ple
 
 <h2>Mission</h2>
 
-To create a desktop environment which is compatible with low performance devices, and will allow managing applications, data and hardware components, built following modularity, integration, lightness and simplicity principles, using open source technologies.
+The aim of MoonlightDE is to create a desktop environment compatible with low performance devices, and allow managing applications, data and hardware components, built following modularity, integration, lightness and simplicity principles, using open source technologies.
 
 Integration in Moonlight desktop environment is reached, internally, through grouping different modules into a single application as plugins and, externally, using XDG standards to allow interoperability with applications developed by third.
 
@@ -54,6 +54,6 @@ Design: It's required knowledge about any image editing tool such as Gimp and en
 
 Documentation: Knowledge about HTML, CSS or another web technology.
 
-Internacionalization: Qt internationalization tools.
+Internationalization: Qt internationalization tools.
 
-Testing: Ctest, Valgrind y GDB.
+Testing: Ctest, Valgrind and GDB.
