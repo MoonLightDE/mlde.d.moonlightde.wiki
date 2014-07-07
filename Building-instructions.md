@@ -14,16 +14,16 @@ If you installed QT5.2 manually, you must perform the following configurations:
 * After installing we must register the QT5.2 installation path in .bashrc file are inserted the following instructions:
 
 ```bash
-#QTDIR must point out to qt5.2 installation path
+# QTDIR must point out to qt5.2 installation path
 export QTDIR="/opt/Qt5.2.0/5.2.0/gcc_64"
-#change by:
-#export QTDIR="/opt/Qt5.2.0/5.2.0/gcc" if you use 32 bits.
+# change by:
+# export QTDIR="/opt/Qt5.2.0/5.2.0/gcc" if you use 32 bits.
 
 export PATH=$PATH:"QTDIR/bin"
 export CMAKE_PREFIX_PATH="$QTDIR/lib/cmake"
 export PKG_CONFIG_PATH="$QTDIR/lib/pkgconfig"
 
-replace library path by the real path where is installed
+# replace library path by the real path where is installed
 export LD_LIBRARY_PATH="$QTDIR/lib"
 ```
 Now we are ready to build the system, is important to perform the steps just as shown in here:
