@@ -23,7 +23,6 @@ This site is currently under construction. If you are interested in helping, ple
 
 The aim of MoonlightDE is to create a desktop environment compatible with low performance devices, and allow managing applications, data and hardware components, built following modularity, integration, lightness and simplicity principles, using open source technologies.
 
-Integration in Moonlight desktop environment is reached, internally, through grouping different modules into a single application as plugins and, externally, using XDG standards to allow interoperability with applications developed by third.
 
 <h2>Opportunities</h2>
 
