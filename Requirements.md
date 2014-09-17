@@ -23,6 +23,7 @@ Functional Requirements
         User experience support. (full help!)
 
     Hardware management:
+        LAN & Wifi
         Fixed and portable storage devices management.
         Processor and RAM usage report.
         Keyboard, mouse, screen, and other devices management.
