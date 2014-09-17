@@ -28,6 +28,7 @@ Functional Requirements
         Processor and RAM usage report.
         Keyboard, mouse, screen, and other devices management.
         Power management.
+        Screen resolution and 2nd screen
 
 Non-Functional Requirements
 
