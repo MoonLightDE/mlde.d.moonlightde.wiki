@@ -28,7 +28,7 @@ Functional Requirements
         Keyboard, mouse, screen, and other devices management.
         Power management.
 
-Non-Functional:
-
-Requirements 1. The whole desktop must not go over 40 mb of memory. 2. The responce time must be under 500 ms.
+Non-Functional Requirements
+    The whole desktop must not go over 40 mb of memory. 
+    The responce time must be under 500 ms.
 
