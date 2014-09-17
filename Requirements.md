@@ -29,6 +29,7 @@ Functional Requirements
         Power management.
 
 Non-Functional Requirements
+
     The whole desktop must not go over 40 mb of memory. 
     The responce time must be under 500 ms.
 
