@@ -6,13 +6,13 @@ The desktop environment core is responsible for managing the various components 
 > Description: The DE goes through a set of states which determine the behavior of the applications that compose it; therefore notifications should be issued when a change occurs. The states are: starting, running, blocked and ending.
 
   **Flows:**
-   * Starting: Registered components in the specified profile are activated and the main widgets are loaded. If a profile is not specified, use "Default"; in the absence of it, copy the original one from the system is loaded. An interface to indicate that components are being loaded is displayed.
+   * Starting: Registered components in the specified profile are activated. If a profile is not specified, use "Default"; in the absence of it, copy the original one from the system is loaded. An interface to indicate that components are being loaded is displayed.
    * Running: The desktop is shown.
    * Blocked: The blocking screen is shown.
    * Ending: If other applications are running the user is prompted for confirmation; after that, the session is closed.
   
 2. **Managing components**
-> Description: Components provide the functionality to the system. A set of these are loaded at logon and another is loaded on demand. These can be installed in different places so the system should allow to set the path in which they are sought. For more information about components see the [CppMicroServices](http://cppmicroservices.org/doc_latest/index.html) documentation.
+> Description: Components provide the functionality to the system. A set of these are loaded at login and another is loaded on demand. These can be installed in different places so the system should allow to set the path in which they are sought. For more information about components see the [CppMicroServices](http://cppmicroservices.org/doc_latest/index.html) documentation.
 
   **Flows:**
    * Load: Given the name of a component, locate the appropriate library, load it and enable the module.
@@ -30,7 +30,7 @@ The desktop environment core is responsible for managing the various components 
    * Release contract: Allow a contract to be closed.
 
 4. **Manage configuration profile**
-> Description: The DE is formed from the components installed in the system, among them are the functionalities. Configuration profile is the name given to a selection of these components. Profiles are used to define which components are loaded at logon. They can also be used to separate the desktop components across multiple instances, for development purposes or to isolate unstable components.
+> Description: The DE is formed from the components installed in the system, among them are the functionalities. Configuration profile is the name given to a selection of these components. Profiles are used to define which components are loaded at login. They can also be used to separate the desktop components across multiple instances, for development purposes or to isolate unstable components.
 
   **Flows:**
    * Get modules list: The system will allow to obtain a list of configured modules.
@@ -41,4 +41,4 @@ The desktop environment core is responsible for managing the various components 
 ### Core non-functional requirements:
   * To consume less than 3 Mb of RAM.
   * To be loaded in less than 500ms.
-  * To fulfill the standard specification of activities for the XDG desktop.
+
