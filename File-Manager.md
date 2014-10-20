@@ -1,5 +1,4 @@
 # File Manager
-====================================================
 Throwght a simple and functional interface provides a local and remote file browsing over the protocols supported by gvfs. With extensible "file actions" and storage devices management. It its inspired in PCmanFm and NewBreeze.
 
 Depends:
