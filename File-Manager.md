@@ -1,9 +1,15 @@
 Throwght a simple and functional interface provides a local and remote file browsing over the protocols supported by gvfs. With extensible "file actions" and storage devices management. It its inspired in PCmanFm and NewBreeze.
 
 Depends:
-- libfm
-- liblxqt
-- menu-cache
+* libfm
+* liblxqt
+* menu-cache
+
+Functionalities:
+* Browse local file systems.
+* Browse remote files systems.
+* Display desktop.
+* Manage bookmarks.
 
 
 ## Arquitecture:
