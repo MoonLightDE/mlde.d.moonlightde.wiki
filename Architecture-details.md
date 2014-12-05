@@ -16,4 +16,4 @@ In the system layers are placed the system dependent components, by example the 
 * Module Template
 * Panel
 * Files manager
-* <a https://github.com/MoonLightDE/MoonLightDE/wiki/Architecture:-NavigationService> Navigation Service</a>
+* <a href="https://github.com/MoonLightDE/MoonLightDE/wiki/Architecture:-NavigationService"> Navigation Service</a>
