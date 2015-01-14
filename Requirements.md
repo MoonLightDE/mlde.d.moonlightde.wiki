@@ -23,7 +23,7 @@ Functional Requirements
         User experience support. (full help!)
 
     Hardware management:
-        LAN & Wifi
+        LAN & WiFy
         Fixed and portable storage devices management.
         Processor and RAM usage report.
         Keyboard, mouse, screen, and other devices management.
@@ -33,5 +33,8 @@ Functional Requirements
 Non-Functional Requirements
 
     The whole desktop must not go over 40 mb of memory. 
-    The responce time must be under 500 ms.
+    The response time must be under 500 ms.
+    The different functional parts of the DE should be isolated into modules in order to allow it's adaptation to different environments.
+
+
 
