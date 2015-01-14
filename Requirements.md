@@ -15,7 +15,6 @@ Functional Requirements
         Credentials management.
         PGP system integration.
         Secure user and password storage. (Keys ring)
-        LDAP and Active Directory integration. (Specific requirement of Nova)
         Privileges escalation. (gksu alike)
         Environment administration. (Desktop wide configurations)
         Support of applications specific configurations. (gsettings alike or something more efficient)
