@@ -52,7 +52,6 @@ Functional Requirements
   1. List available remote file systems (according to the system capabilities).
 
 1. Data management
-  1. Local and remote file management.
   1. Security management.
    1. Users administration.
    1. Credentials management.
