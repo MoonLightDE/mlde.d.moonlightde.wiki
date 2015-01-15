@@ -8,7 +8,7 @@ Functional Requirements
   1. remove applications.
 
 1. System process management.
-  1. List.
+ 1. List.
   1. Start.
   1. Stop.
   1. Restart.
