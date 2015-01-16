@@ -118,7 +118,7 @@
   1. Dismiss notification.
   1. Perform notification action.
 
-1. Date date and time management.
+1. Date and time management.
   1. Show date and time.
   1. Show timezone.
   1. Set timezone.
@@ -136,9 +136,9 @@
   1. Record desktop items position.
   1. Sort desktop items.
   1. Change wallpaper.
-  1. Display file operations at the contextual menu.
-  1. Display "desktop properties" entry at the contextual menu.
-  1. Display "screen properties"  at the contextual menu
+  1. Display file operations.
+  1. Display desktop properties.
+  1. Display screen properties.
 
 1. Screen management.
   1. Display available screen geometries.
