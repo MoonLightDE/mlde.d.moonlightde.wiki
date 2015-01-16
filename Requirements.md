@@ -1,11 +1,18 @@
 Functional Requirements
 
-1. Applications management.
-  1. Launch
-  1. Kill
-  1. List
-  1. Append
-  1. remove applications.
+1. Applications and modules management.
+  1. Start.
+    1. Application.
+    1. Module.
+  1. Stop.
+    1. Application.
+    1. Module.
+  1. List.
+    1. Favorite applications.
+    1. User applications.
+    1. Settings applications and modules.
+  1. Set application as favorite.
+  1. Unset application as favorite.
 
 1. System process management.
   1. List.
@@ -37,32 +44,89 @@ Functional Requirements
 
 1. File system management.
   1. Display folder content.
-  1. Display file properties.
+  1. Display file/folder properties.
   1. Open folder.
   1. Open file.
+  1. Open file with an specific application.
+  1. Set default application for open a given file type (mimetype).
   1. Remove file/folder.
   1. Rename file/folder.
   1. Copy file/folder.
   1. Move file/folder.
   1. Create from template file/folder.
+  1. Change file/folder permission.
   1. Show/hide protected files.
   1. Sort folder content.
   1. Mount remote file system (according to the system capabilities). 
   1. Unmount remote file system (according to the system capabilities).
   1. List available remote file systems (according to the system capabilities).
+  1. File system management as root.
 
-1. Data management
-  1. Security management.
-   1. Users administration.
-   1. Credentials management.
-    1. PGP system integration.
-    1. Secure user and password storage. (Keys ring)
-   1. LDAP and Active Directory integration. (Specific requirement of Nova)
-   1. Privileges escalation. (gksu alike)
-   1. Environment administration. (Desktop wide configurations)
-  1. Support of applications specific configurations. (gsettings alike or something more efficient)
-  1. Look and feel management.
-  1. User experience support. (full help!)
+1. Environment variables management (****)
+  1. Set variable.
+  1. Unset variable.
+  1. Notify update.
+  1. Set application specific variable.
+  1. Unset application specific variable.
+
+1. Look and Feel management
+  1. List available "qss" themes.
+  1. Set "qss" theme.
+  1. List available icon themes.
+  1. Set icon theme.
+
+1. Help
+  1. Show first use help.
+  1. Show usage tips.
+  1. Enable/Disable tips. 
+
+1. Display system tree.
+  1. List portable storage devices.
+  1. Display available actions for storage devices.
+    1. Mount.
+    1. Unmount.
+    1. Remove.
+    1. Format.
+  1. List mounted remote file systems.
+  1. Display available actions for remote file systems.
+    1. Unmount.
+    1. Enable/Disable mount on startup.
+    1. Remember place.
+    1. Forgot place (must be remembered before).
+  1. List favorite places.
+  1. Display available actions for favorite places.
+    1. Add favorite place.
+    1. Remove favorite place.
+
+1. Display applications indicators.
+  1. Select indicators to be displayed.
+  1. Shrink indicators list.
+  1. Extend indicators list.
+
+1. Windows management
+  1. Show all open windows.
+  1. Show open windows per desktop.
+  1. Minimize.
+  1. Maximize. 
+  1. Close.
+  1. Raise.
+  1. Move to another desktop.
+
+1. Notifications management.
+  1. Display notification. 
+  1. Update notification.
+  1. Display notifications list.
+  1. Dismiss notification.
+  1. Perform notification action.
+
+1. Users management
+  1. Change user name.
+  1. Change user password.
+  1. Enable/Disable auto startup.
+  1. Add user (as root).
+  1. Remove user (as root).
+  1. List users.
+
 1. Hardware management:
   1. Fixed and portable storage devices management.
   1. Processor and RAM usage report.
