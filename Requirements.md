@@ -1,4 +1,4 @@
-Functional Requirements
+## Functional Requirements
 
 1. Applications and modules management.
   1. Start.
@@ -62,7 +62,7 @@ Functional Requirements
   1. List available remote file systems (according to the system capabilities).
   1. File system management as root.
 
-1. Environment variables management (****)
+1. Environment variables management (*****)
   1. Set variable.
   1. Unset variable.
   1. Notify update.
@@ -80,7 +80,7 @@ Functional Requirements
   1. Show usage tips.
   1. Enable/Disable tips. 
 
-1. Display system tree.
+1. System tree management.
   1. List portable storage devices.
   1. Display available actions for storage devices.
     1. Mount.
@@ -110,7 +110,7 @@ Functional Requirements
   1. Maximize. 
   1. Close.
   1. Raise.
-  1. Move to another desktop.
+  1. Move window to another desktop.
 
 1. Notifications management.
   1. Display notification. 
@@ -127,15 +127,43 @@ Functional Requirements
   1. Remove user (as root).
   1. List users.
 
-1. Hardware management:
-  1. Fixed and portable storage devices management.
-  1. Processor and RAM usage report.
-  1. Keyboard, mouse, screen, and other devices management.
-  1. Power management.
+1. Date date and time management.
+  1. Show date and time.
+  1. Show timezone.
+  1. Set timezone.
+  1. Show calendar.
+  1. Set date and time.
+  1. Show events.
+  1. Create event.
+  1. Remove event.
+  1. Alert for incoming events.
 
-Non-Functional Requirements
-Presentation:
-* The folder content must be displayed into the 
+1. Desktop management.
+  1. Display desktop files&folders.
+  1. Display background wallpaper.
+  1. Change desktop items position.
+  1. Record desktop items position.
+  1. Sort desktop items.
+  1. Change wallpaper.
+  1. Display file operations at the contextual menu.
+  1. Display "desktop properties" entry at the contextual menu.
+  1. Display "screen properties"  at the contextual menu
 
-1. The whole desktop must not go over 40 mb of memory.
+1. Screen management.
+  1. Display available screen geometries.
+  1. Set screen geometry.
+  1. Display screens status.
+  1. Enable/Disable screen.
+  1. Change screens mode (mirror, extend).
+
+## Non-Functional Requirements
+
+### Presentation:
+* Applications list must be displayed into a dash.
+* Notifications are listed in a panel at the right side of the screen.
+* Background user tasks are displayed at the bottom of the screen behind the notifications.
+* Font size must be adapted to the screen size.
+
+### Performance
+1. The whole desktop must not go over 20 mb of memory.
 2. The responce time must be under 500 ms.
