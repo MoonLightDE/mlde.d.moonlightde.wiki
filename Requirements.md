@@ -1,18 +1,23 @@
 ## Functional Requirements
 
-1. Applications and modules management.
+1. Applications management.
   1. Start.
-    1. Application.
-    1. Module.
   1. Stop.
-    1. Application.
-    1. Module.
   1. List.
     1. Favorite applications.
     1. User applications.
-    1. Settings applications and modules.
+    1. Settings applications.
   1. Set application as favorite.
   1. Unset application as favorite.
+
+1.  Modules management.
+  1. List.
+  1. Start.
+  1. Stop.
+  1. Restart.
+  1. Change start order.
+  1. Enable autostart.
+  1. Disable autostart.
 
 1. System process management.
   1. List.
@@ -29,7 +34,6 @@
   1. Resume (if possible).
   1. Show progress (if possible)
   1. Queue management.
-    1. Add.
     1. Remove.
     1. Change order.
 
@@ -39,35 +43,33 @@
   1. Shutdown.
   1. Reboot.
   1. Switch user.
-  1. Block session.
-  1. Terminate session.
+  1. Lock session.
+  1. Logout.
 
 1. File system management.
-  1. Display folder content.
   1. Display file/folder properties.
-  1. Open folder.
+  1. Open folder in new Window.
+  1. Open folder in new Tab.
   1. Open file.
   1. Open file with an specific application.
   1. Set default application for open a given file type (mimetype).
-  1. Remove file/folder.
+  1. Remove file/folder (parallel or queued).
   1. Rename file/folder.
-  1. Copy file/folder.
-  1. Move file/folder.
+  1. Copy file/folder (parallel or queued).
+  1. Send to favorite places (parallel or queued).
+  1. Move file/folder (parallel or queued).
   1. Create from template file/folder.
-  1. Change file/folder permission.
-  1. Show/hide protected files.
+  1. Change file/folder permissions.
+  1. Show/hide hidden files.
   1. Sort folder content.
+  1. File system management as another user.
+
+1. Remote file system management.
+  1. List mounted remote file systems.
+  1. List available remote file systems (according to the system capabilities).
   1. Mount remote file system (according to the system capabilities). 
   1. Unmount remote file system (according to the system capabilities).
-  1. List available remote file systems (according to the system capabilities).
-  1. File system management as root.
-
-1. Environment variables management (*****)
-  1. Set variable.
-  1. Unset variable.
-  1. Notify update.
-  1. Set application specific variable.
-  1. Unset application specific variable.
+  1. Enable/Disable file system mount on login.   
 
 1. Look and Feel management
   1. List available "qss" themes.
@@ -80,25 +82,22 @@
   1. Show usage tips.
   1. Enable/Disable tips. 
 
-1. System tree management.
+1. Portable storage management.
   1. List portable storage devices.
   1. Display available actions for storage devices.
     1. Mount.
     1. Unmount.
     1. Remove.
     1. Format.
-  1. List mounted remote file systems.
-  1. Display available actions for remote file systems.
-    1. Unmount.
-    1. Enable/Disable mount on startup.
-    1. Remember place.
-    1. Forgot place (must be remembered before).
+
+1. Favorites places management.
   1. List favorite places.
   1. Display available actions for favorite places.
     1. Add favorite place.
     1. Remove favorite place.
 
-1. Display applications indicators.
+1. Applications indicators management.
+  1. Display indicators area.
   1. Select indicators to be displayed.
   1. Shrink indicators list.
   1. Extend indicators list.
@@ -118,14 +117,6 @@
   1. Display notifications list.
   1. Dismiss notification.
   1. Perform notification action.
-
-1. Users management
-  1. Change user name.
-  1. Change user password.
-  1. Enable/Disable auto startup.
-  1. Add user (as root).
-  1. Remove user (as root).
-  1. List users.
 
 1. Date date and time management.
   1. Show date and time.
@@ -155,6 +146,21 @@
   1. Display screens status.
   1. Enable/Disable screen.
   1. Change screens mode (mirror, extend).
+
+1. Users management
+  1. Change user name.
+  1. Change user password.
+  1. Enable/Disable auto startup.
+  1. Add user (as root).
+  1. Remove user (as root).
+  1. List users.
+
+1. Environment variables management (*****)
+  1. Set variable.
+  1. Unset variable.
+  1. Notify update.
+  1. Set application specific variable.
+  1. Unset application specific variable.
 
 ## Non-Functional Requirements
 
