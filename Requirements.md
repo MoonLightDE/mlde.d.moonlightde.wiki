@@ -47,7 +47,7 @@
     1. Sort folder content.
     1. File system management as another user.
 
-  1. Remote file system management.
+  1. Network file system management.
     1. List mounted remote file systems.
     1. List available remote file systems (according to the system capabilities).
     1. Mount remote file system (according to the system capabilities). 
