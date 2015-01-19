@@ -26,7 +26,48 @@
   1. Restart.
   1. Enable autostart.
   1. Disable autostart.
-  
+
+
+1. System browsing
+  1. File system management.
+    1. Display file/folder properties.
+    1. Open folder in new Window.
+    1. Open folder in new Tab.
+    1. Open file.
+    1. Open file with an specific application.
+    1. Set default application for open a given file type (mimetype).
+    1. Remove file/folder (parallel or queued).
+    1. Rename file/folder.
+    1. Copy file/folder (parallel or queued).
+    1. Send to favorite places (parallel or queued).
+    1. Move file/folder (parallel or queued).
+    1. Create from template file/folder.
+    1. Change file/folder permissions.
+    1. Show/hide hidden files.
+    1. Sort folder content.
+    1. File system management as another user.
+
+  1. Remote file system management.
+    1. List mounted remote file systems.
+    1. List available remote file systems (according to the system capabilities).
+    1. Mount remote file system (according to the system capabilities). 
+    1. Unmount remote file system (according to the system capabilities).
+    1. Enable/Disable file system mount on login.   
+    
+  1. Portable storage management.
+    1. List portable storage devices.
+    1. Display available actions for storage devices.
+      1. Mount.
+      1. Unmount.
+      1. Remove.
+      1. Format.
+
+  1. Favorites places management.
+    1. List favorite places.
+    1. Display available actions for favorite places.
+      1. Add favorite place.
+      1. Remove favorite place.
+
 1. Background user tasks management (tasks that the user perform in background, such as file copy, downloads, software updates, and others)
   1. Show status.
   1. Cancel.
@@ -46,31 +87,6 @@
   1. Lock session.
   1. Logout.
 
-1. File system management.
-  1. Display file/folder properties.
-  1. Open folder in new Window.
-  1. Open folder in new Tab.
-  1. Open file.
-  1. Open file with an specific application.
-  1. Set default application for open a given file type (mimetype).
-  1. Remove file/folder (parallel or queued).
-  1. Rename file/folder.
-  1. Copy file/folder (parallel or queued).
-  1. Send to favorite places (parallel or queued).
-  1. Move file/folder (parallel or queued).
-  1. Create from template file/folder.
-  1. Change file/folder permissions.
-  1. Show/hide hidden files.
-  1. Sort folder content.
-  1. File system management as another user.
-
-1. Remote file system management.
-  1. List mounted remote file systems.
-  1. List available remote file systems (according to the system capabilities).
-  1. Mount remote file system (according to the system capabilities). 
-  1. Unmount remote file system (according to the system capabilities).
-  1. Enable/Disable file system mount on login.   
-
 1. Look and Feel management
   1. List available "qss" themes.
   1. Set "qss" theme.
@@ -81,20 +97,6 @@
   1. Show first use help.
   1. Show usage tips.
   1. Enable/Disable tips. 
-
-1. Portable storage management.
-  1. List portable storage devices.
-  1. Display available actions for storage devices.
-    1. Mount.
-    1. Unmount.
-    1. Remove.
-    1. Format.
-
-1. Favorites places management.
-  1. List favorite places.
-  1. Display available actions for favorite places.
-    1. Add favorite place.
-    1. Remove favorite place.
 
 1. Applications indicators management.
   1. Display indicators area.
