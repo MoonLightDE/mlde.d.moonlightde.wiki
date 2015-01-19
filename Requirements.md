@@ -143,21 +143,6 @@
   1. Display desktop properties.
   1. Display screen properties.
 
-1. Screen management.
-  1. Display available screen geometries.
-  1. Set screen geometry.
-  1. Display screens status.
-  1. Enable/Disable screen.
-  1. Change screens mode (mirror, extend).
-
-1. Users management
-  1. Change user name.
-  1. Change user password.
-  1. Enable/Disable auto startup.
-  1. Add user (as root).
-  1. Remove user (as root).
-  1. List users.
-
 1. Environment variables management (*****)
   1. Set variable.
   1. Unset variable.
