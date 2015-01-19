@@ -118,7 +118,8 @@
   1. Update notification.
   1. Display notifications list.
   1. Dismiss notification.
-  1. Perform notification action.
+  1. Display notifications actions.
+   1. Perform notification action.
 
 1. Date and time management.
   1. Show date and time.
