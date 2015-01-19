@@ -54,9 +54,9 @@
     1. Unmount remote file system (according to the system capabilities).
     1. Enable/Disable file system mount on login.   
     
-  1. Portable storage management.
-    1. List portable storage devices.
-    1. Display available actions for storage devices.
+  1. Removable storage devices management.
+    1. List removable storage devices.
+    1. Display available actions for removable storage devices.
       1. Mount.
       1. Unmount.
       1. Remove.
