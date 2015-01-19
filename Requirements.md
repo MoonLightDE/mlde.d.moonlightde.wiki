@@ -1,4 +1,4 @@
-## Functional Requirements
+## Functional Requirements (todo: link to prototypes)
 
 1. Applications management.
   1. Start.
@@ -166,8 +166,13 @@
 
 ## Non-Functional Requirements
 
-### Presentation:
-* Applications list must be displayed into a dash.
+### Presentation: (fix: group with the FR)
+* Display a bottom panel for quick system navigation. 
+* Applications list must be displayed into a dash wish must be accessible from the bottom panel.
+* Display open windows in a list inside the bottom panel.
+* Display applications indicators inside the bottom panel.
+* Display date and time at the bottom panel.
+
 * Notifications are listed in a panel at the right side of the screen.
 * Background user tasks are displayed at the bottom of the screen behind the notifications.
 * Font size must be adapted to the screen size.
