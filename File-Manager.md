@@ -12,5 +12,5 @@ Functionalities:
 * Manage bookmarks.
 
 
-## Arquitecture:
+## Architecture:
 This module is build according to the MVC pattern. There are views, that display the data to the user, models that communicate whit the real file systems and controllers in order to create the bindings between the the parts.
