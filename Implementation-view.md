@@ -2,12 +2,12 @@
 Root
 - include `public headers`
   - component_name
-  -
+  - 
 - src
   - component_name
 - test
   - component_name
-  -
+  - 
 - thirdParty
   - external projects
 
