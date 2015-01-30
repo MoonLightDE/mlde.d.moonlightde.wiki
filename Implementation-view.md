@@ -1,11 +1,11 @@
 ### Folder structure:
 Root
 - include `public headers`
-  - <component_name>
+  - component_name
 - src
-  - <component_name>
+  - component_name
 - test
-  - <component_name>
+  - component_name
 - thirdParty
   - external projects
 
