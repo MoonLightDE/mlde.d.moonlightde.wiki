@@ -5,6 +5,7 @@ Root
   - 
 - src
   - component_name
+  - 
 - test
   - component_name
   - 
