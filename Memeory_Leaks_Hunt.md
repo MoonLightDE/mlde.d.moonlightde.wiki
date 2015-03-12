@@ -1,4 +1,4 @@
-In this page are recorded tips about avoiding memory leaks learned while working with moonlightDE.
+In this page are recorded tips about avoiding memory leaks learned while working with moonlightDE. First to all interest, read http://www.cprogramming.com/debugging/valgrind.html a nice post about leaks detection with valgrind.
 
 ### GVFS and GLIB
 
