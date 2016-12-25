@@ -1,4 +1,5 @@
 In this tutorial we will explain the necessary steps to build Moonlight desktop environment. If you find any mistake please report it to the mailing list.
+Note: "checkinstall" is recommended for deployment in debian based system if you are using another please use "make install insted". 
 
 ### Dependencies
 1. GCC 4.6 (available in repositories)
@@ -33,14 +34,17 @@ Now we are ready to build the system, is important to perform the steps just as 
   2. Create a folder to compile: `mkdir build` and access to the folder `cd build`
   3. Configure the building of LibC++MicroServices: `cmake .. -DLIBRARY_INSTALL_DIR=/usr/local/lib`. If you wish this library documentation to be generated before executing this step, you must install the package doxygen, the generated documentation is installed in: `/usr/local/share/CppMicroServices/doc/`.
   4. Build: `make`
-  5. Install: `sudo checkinstall --pkgname libc++microservices`
+  5. Install: `sudo make install`
+  6. Alternate install for Debian based systems: `sudo checkinstall --pkgname libc++microservices`
 
 2. **Core**
    1. Download the sources: `git clone -b core https://github.com/MoonLightDE/MoonLightDE.git`
    2. Create a "build" folder inside the folder containing the sources: `mkdir build`.
    3. Configure cmake: `cmake ...`
    4. Build: `make`
-   5. Install: `sudo checkinstall --pkgname moonlight-core`
+   5. Install: `sudo make install`
+   6. Alternate install for Debian based systems: `sudo checkinstall --pkgname moonlight-core`
+
 3. Lxqt-session (see the lxqt build instructions)
 4. Lxqt-common (see the lxqt build instructions)
 
