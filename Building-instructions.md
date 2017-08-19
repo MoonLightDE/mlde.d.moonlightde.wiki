@@ -1,43 +1,33 @@
-In this tutorial we will explain the necessary steps to build Moonlight desktop environment. If you find any mistake please report it to the mailing list.
-Note: "checkinstall" is recommended for deployment in debian based system if you are using another please use "make install insted". 
+As any Linux and Unix software, you must build and then install the produced programs from sources. The build process its take sources and produce the programs by hand, for Moonlight desktop environment its recommended try to search if there a ready to use package made for your distribution.
 
-### Dependencies
-1. GCC 4.6 (available in repositories)
-2. CMake 2.8 (available in repositories: debian wheezy, ubuntu 13.04, 13.10)
+## Requirements and Dependencies
+1. GCC 4.6 (*) or superior
+2. CMake 2.8 or superior
+3. Qt 5.2 or superior
 3. [libqtxdg](https://github.com/lxde/libqtxdg) for Qt5
 4. [liblxqt](https://github.com/lxde/liblxqt) for Qt5
-5. QT 5.2 and its dependencies
 
-> libx11-xcb-dev libxcb-dri2-0-dev libxcb-glx0-dev libxcb-icccm4 libxcb-image0 libxcb-render-util0 libxcb-sync0 libxxf86vm-dev<br>
-x11proto-dri2-dev x11proto-gl-dev x11proto-xf86vidmode-dev libglu1-mesa-dev libgl1-mesa-dev mesa-common-dev libdrm-dev libkms1
+Due makes use of C++11 features, the GCC and QT5, any version of OS distribution since 2016 have it, for olders you must use backported packages or try to find a ready to use packages for your linux, either must be build/backported and install by yourself.
 
-If you installed QT5.2 manually, you must perform the following configurations:
-* After installing we must register the QT5.2 installation path in .bashrc file are inserted the following instructions:
+## Build process
 
-```bash
-# QTDIR must point out to qt5.2 installation path
-export QTDIR="/opt/Qt5.2.0/5.2.0/gcc_64"
-# change by:
-# export QTDIR="/opt/Qt5.2.0/5.2.0/gcc" if you use 32 bits.
+All the desktop unless others, have a base in C++ Micro Services, event usage of Dbus. In this way the comunication with each desktop component are fast taking in consideration the QT5 heaviweight.
 
-export PATH=$PATH:"QTDIR/bin"
-export CMAKE_PREFIX_PATH="$QTDIR/lib/cmake"
-export PKG_CONFIG_PATH="$QTDIR/lib/pkgconfig"
+### **1** Build CppMicroServices library
 
-# replace library path by the real path where is installed
-export LD_LIBRARY_PATH="$QTDIR/lib"
-```
-Now we are ready to build the system, is important to perform the steps just as shown in here:
+Moonlight use a modified version of The C++ Micro Services library, version series 2.X (today C++ Micro services are in 3.X), provides a dynamic service registry and module system, partially based the OSGi Core Release 5 specifications, and a gcc with C++11 features its mandatory:
 
-1. **LibCppMicroServices**
   1. Download the sources: `git clone https://github.com/MoonLightDE/CppMicroServices.git`
-  2. Create a folder to compile: `mkdir build` and access to the folder `cd build`
-  3. Configure the building of LibC++MicroServices: `cmake .. -DLIBRARY_INSTALL_DIR=/usr/local/lib`. If you wish this library documentation to be generated before executing this step, you must install the package doxygen, the generated documentation is installed in: `/usr/local/share/CppMicroServices/doc/`.
+  2. Create a folder to compile: `mkdir build;cd build`
+  3. Configure the building of LibC++MicroServices: `cmake .. -DLIBRARY_INSTALL_DIR=/usr/local/lib`
   4. Build: `make`
   5. Install: `sudo make install`
-  6. Alternate install for Debian based systems: `sudo checkinstall --pkgname libc++microservices`
 
-2. **Core**
+If you wish this library documentation to be generated before install, you must have installed `doxygen`, the generated documentation will be at: `/usr/local/share/CppMicroServices/doc/`.
+
+### **2** Build Moonlight core
+
+
    1. Download the sources: `git clone -b core https://github.com/MoonLightDE/MoonLightDE.git`
    2. Create a "build" folder inside the folder containing the sources: `mkdir build`.
    3. Configure cmake: `cmake ...`
