@@ -27,13 +27,19 @@ If you wish this library documentation to be generated before install, you must 
 
 ### **2** Build Moonlight core
 
+The core Moonlight software produced the start point to use the desktop, and coordinates the communication between modules and the CppMicroServices have the registration of that modules
 
-   1. Download the sources: `git clone -b core https://github.com/MoonLightDE/MoonLightDE.git`
-   2. Create a "build" folder inside the folder containing the sources: `mkdir build`.
-   3. Configure cmake: `cmake ...`
+   1. Download the sources: `git clone https://github.com/MoonLightDE/MoonLightDE.git`
+   2. Create a "build" folder inside the folder containing the sources: `mkdir build; cd build`.
+   3. Configure it, the CppMicroServices library must be preinstalled: `cmake ..`
    4. Build: `make`
-   5. Install: `sudo make install`
-   6. Alternate install for Debian based systems: `sudo checkinstall --pkgname moonlight-core`
+   5. Install: `make install`
+   6. Now the moonligth-core program are installed to lauch
+
+### **3** Complementary software
+
+Moonlight Desktop are based and inspired in the pre LXQt, the RazorQT desktop and the simplicity of LXDE, so when get fissioned many modules comes usefully to MoonlightDE.
+So event reinventing the well, lest get reuse it:
 
 3. Lxqt-session (see the lxqt build instructions)
 4. Lxqt-common (see the lxqt build instructions)
